@@ -13,7 +13,7 @@
 
 </div>
 
-## 🌟 Overview
+##  Overview
 
 StreamChain is a revolutionary decentralized video platform that combines:
 - **IPFS** for censorship-resistant storage
@@ -22,22 +22,22 @@ StreamChain is a revolutionary decentralized video platform that combines:
 - **AI** for client-side content moderation
 - **DAO** for community governance
 
-## ✨ Key Features
+##  Key Features
 
 ### For Creators
-- 🎥 **Uncensored Publishing** - Your content on IPFS, nobody can take it down
-- 💰 **90% Revenue Share** - Keep most of your earnings vs 55-70% on traditional platforms
-- ⚡ **Instant Payouts** - Crypto payments, no 30-day holds
-- 🔐 **Full Ownership** - You control your content and audience
-- 📊 **Real-time Analytics** - Track views, earnings, and engagement
-- 🎫 **Multiple Revenue Streams** - Subscriptions, pay-per-view, tips, super chat
+-  **Uncensored Publishing** - Your content on IPFS, nobody can take it down
+-  **90% Revenue Share** - Keep most of your earnings vs 55-70% on traditional platforms
+-  **Instant Payouts** - Crypto payments, no 30-day holds
+-  **Full Ownership** - You control your content and audience
+-  **Real-time Analytics** - Track views, earnings, and engagement
+-  **Multiple Revenue Streams** - Subscriptions, pay-per-view, tips, super chat
 
 ### For Viewers
-- 🌍 **Global Access** - No geo-restrictions
-- 🚀 **Fast Streaming** - P2P technology for faster load times
-- 🔒 **Privacy** - No tracking, no data collection
-- 💎 **Support Creators Directly** - 100% of your payment goes to creators
-- 🗳️ **Community Governance** - Vote on platform decisions with tokens
+-  **Global Access** - No geo-restrictions
+-  **Fast Streaming** - P2P technology for faster load times
+-  **Privacy** - No tracking, no data collection
+-  **Support Creators Directly** - 100% of your payment goes to creators
+-  **Community Governance** - Vote on platform decisions with tokens
 
 ### Technical Highlights
 - **Sub-3s Video Start Time** via WebTorrent P2P
@@ -46,7 +46,7 @@ StreamChain is a revolutionary decentralized video platform that combines:
 - **Decentralized Storage** - IPFS + Arweave
 - **DAO Moderation** - Community-driven content review
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -66,7 +66,7 @@ StreamChain is a revolutionary decentralized video platform that combines:
   Web3.Storage       + P2P Seeds    Polygon/Base
 ```
 
-## 📦 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **Framework**: Next.js 14 (App Router)
@@ -95,7 +95,7 @@ StreamChain is a revolutionary decentralized video platform that combines:
 - **NLP**: Custom hate speech detection
 - **Execution**: Client-side (privacy-preserving)
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js 18+ 
@@ -157,7 +157,7 @@ npm run dev
 
 Visit `http://localhost:3000` 🎉
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 streamchain/
@@ -207,7 +207,7 @@ Fetch Metadata → Load via WebTorrent → P2P Distribution → Video.js Player
 Purchase Subscription/PPV → Smart Contract Payment → 90% to Creator → 10% Platform Fee
 ```
 
-## 💰 Smart Contracts
+##  Smart Contracts
 
 ### CreatorContract
 - Manages individual creator's content and subscriptions
@@ -231,7 +231,7 @@ Purchase Subscription/PPV → Smart Contract Payment → 90% to Creator → 10% 
 - Staking for creator visibility boost
 - 5% APY staking rewards
 
-## 🎮 Usage Examples
+##  Usage Examples
 
 ### Upload a Video
 ```typescript
@@ -256,7 +256,7 @@ const { file } = await streamVideo(magnetURI, (file) => {
 });
 ```
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Run contract tests
@@ -270,7 +270,7 @@ npx hardhat node
 npx hardhat run scripts/deploy.ts --network localhost
 ```
 
-## 🌐 Deployment
+##  Deployment
 
 ### Blockchain
 ```bash
@@ -294,24 +294,24 @@ docker build -t streamchain .
 docker run -p 3000:3000 streamchain
 ```
 
-## 📊 Metrics & Goals
+## Metrics & Goals
 
 ### Year 1 Targets
-- ✅ 100K videos uploaded
-- ✅ 500K monthly active viewers
-- ✅ $1M+ creator earnings
-- ✅ 95%+ harmful content detection
-- ✅ <3s video start time
+-  100K videos uploaded
+-  500K monthly active viewers
+-  $1M+ creator earnings
+-  95%+ harmful content detection
+-  <3s video start time
 
-## 🛡️ Security
+##  Security
 
-- ✅ Smart contracts audited (recommended before mainnet)
-- ✅ Client-side AI (no video data sent to servers)
-- ✅ 7-day withdrawal delay for disputes
-- ✅ Community moderation for edge cases
-- ✅ IPFS content addressing (immutable)
+-  Smart contracts audited (recommended before mainnet)
+-  Client-side AI (no video data sent to servers)
+-  7-day withdrawal delay for disputes
+-  Community moderation for edge cases
+-  IPFS content addressing (immutable)
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
@@ -321,11 +321,11 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📜 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - OpenZeppelin for secure smart contract libraries
 - IPFS/Pinata for decentralized storage
@@ -334,7 +334,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - The Graph for blockchain indexing
 - RainbowKit for Web3 wallet integration
 
-## 📞 Contact & Links
+##  Contact & Links
 
 - **Website**: https://streamchain.io (placeholder)
 - **Twitter**: @StreamChainHQ
@@ -342,9 +342,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Docs**: https://docs.streamchain.io
 - **GitHub**: https://github.com/streamchain
 
-## 🗺️ Roadmap
+##  Roadmap
 
-### Phase 1 (Q1 2024) ✅
+### Phase 1 (Q1 2024) 
 - [x] Core platform MVP
 - [x] IPFS integration
 - [x] Basic smart contracts
@@ -372,7 +372,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**Built with ❤️ by the StreamChain community**
+**Built with  by the StreamChain community**
 
 [Website](https://streamchain.io) • [Documentation](https://docs.streamchain.io) • [Discord](https://discord.gg/streamchain)
 
