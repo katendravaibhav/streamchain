@@ -1,0 +1,33 @@
+node_modules
+.next
+.env
+.env.local
+.env.production
+.env.development
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.DS_Store
+*.pem
+dist
+build
+coverage
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.cache
+
+# Hardhat
+cache
+artifacts
+typechain-types
+
+# IPFS
+.ipfs
+
+# Test
+.nyc_output

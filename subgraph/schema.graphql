@@ -1,0 +1,110 @@
+type Creator @entity {
+  id: ID! # Address
+  contractAddress: Bytes!
+  name: String!
+  videos: [Video!]! @derivedFrom(field: "creator")
+  subscribers: [Subscription!]! @derivedFrom(field: "creator")
+  totalEarnings: BigInt!
+  totalVideos: Int!
+  totalSubscribers: Int!
+  createdAt: BigInt!
+}
+
+type Video @entity {
+  id: ID! # IPFS CID
+  cid: String!
+  metadataCid: String!
+  title: String!
+  description: String!
+  thumbnailCid: String
+  category: String
+  creator: Creator!
+  price: BigInt!
+  requiresPayment: Boolean!
+  views: Int!
+  earnings: BigInt!
+  likes: Int!
+  flagged: Boolean!
+  removed: Boolean!
+  contentRating: String
+  timestamp: BigInt!
+}
+
+type Subscription @entity {
+  id: ID! # Token ID
+  tokenId: BigInt!
+  subscriber: Bytes!
+  creator: Creator!
+  tierId: BigInt!
+  price: BigInt!
+  expiration: BigInt!
+  active: Boolean!
+  purchasedAt: BigInt!
+}
+
+type Tip @entity {
+  id: ID! # Transaction hash
+  tipper: Bytes!
+  creator: Creator!
+  amount: BigInt!
+  message: String
+  timestamp: BigInt!
+}
+
+type Report @entity {
+  id: ID! # Report ID
+  reportId: BigInt!
+  videoCid: String!
+  video: Video
+  reporter: Bytes!
+  reason: String!
+  status: ReportStatus!
+  votesFor: BigInt!
+  votesAgainst: BigInt!
+  voters: [Vote!]! @derivedFrom(field: "report")
+  createdAt: BigInt!
+  endTime: BigInt!
+  resolvedAt: BigInt
+}
+
+enum ReportStatus {
+  Pending
+  UnderReview
+  Approved
+  Rejected
+}
+
+type Vote @entity {
+  id: ID! # Report ID + Voter address
+  report: Report!
+  voter: Bytes!
+  votedFor: Boolean!
+  stake: BigInt!
+  claimed: Boolean!
+  timestamp: BigInt!
+}
+
+type Stake @entity {
+  id: ID! # User address
+  user: Bytes!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
+type Platform @entity {
+  id: ID! # "PLATFORM"
+  totalVideos: Int!
+  totalCreators: Int!
+  totalEarnings: BigInt!
+  totalSubscriptions: Int!
+  totalReports: Int!
+}
+
+type DailyStats @entity {
+  id: ID! # Date timestamp
+  date: BigInt!
+  videosUploaded: Int!
+  subscriptionsPurchased: Int!
+  earningsGenerated: BigInt!
+  newCreators: Int!
+}
